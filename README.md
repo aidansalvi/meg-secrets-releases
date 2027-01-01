@@ -1,6 +1,6 @@
 # Behalf Vault desktop downloads
 
-Official installer releases for [Behalf Vault](https://secrets.getmeg.ai/download).
+Official installer releases for [Behalf Vault](https://vault.withbehalf.com/download).
 
 This repository contains release notes and compiled installer assets only. The application source repository is maintained privately. Publishing downloads here does not grant an open-source license to the application.
 
